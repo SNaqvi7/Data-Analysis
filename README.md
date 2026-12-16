@@ -128,5 +128,5 @@ By analyzing smart device usage patterns, Bellabeat can identify opportunities t
 
 # Tools: Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
-# Author: Your Name
+# Author: Saba Naqvi
 
